@@ -1,111 +1,143 @@
-# Pathfinding Visualizer
+🚀 Pathfinding Visualizer
 
-A React-based pathfinding and maze visualization tool with a dark developer-tool interface, animated grid exploration, draggable start/end nodes, wall drawing, maze generation, and live algorithm statistics.
+An interactive Pathfinding Visualizer built with React, Vite, and Tailwind CSS that demonstrates how popular graph traversal and shortest path algorithms work through smooth animations and real-time visualization.
 
-## Features
+🌐 Live Demo: https://pathfinding-visualizer-pink-delta.vercel.app
 
-- 51 x 51 grid-based visualizer
-- Dark theme inspired by developer tooling
-- Animated maze generation
-- Animated node-by-node pathfinding
-- Drag the green start node
-- Drag the red destination node
-- Draw and erase walls with the mouse
-- Clear path, clear board, and reset controls
-- Live statistics panel
+⸻
 
-## Algorithms
+📸 Preview
 
-### Maze Generation
+Add a screenshot or GIF of your application here.
 
-- Recursive Backtracker
-- Recursive Division
-- Random Maze
-- Prim's Maze Algorithm
+⸻
 
-### Pathfinding
+✨ Features
 
-- Breadth First Search
-- Depth First Search
-- Dijkstra Algorithm
-- A* Search
-- Greedy Best First Search
+* 🎯 Interactive 51 × 51 grid
+* 🌙 Modern dark UI inspired by developer tools
+* 🖱️ Drag & drop Start and Target nodes
+* 🧱 Draw or erase walls using the mouse
+* ⚡ Smooth animated pathfinding visualization
+* 🌀 Animated maze generation
+* 📊 Real-time statistics panel
+* 🧹 Clear path and reset board functionality
+* ⚙️ Multiple animation speed options
 
-## Tech Stack
+⸻
 
-- React
-- JavaScript
-- Tailwind CSS
-- Framer Motion
-- Vite
-- Lucide React icons
+🧠 Pathfinding Algorithms
 
-## Project Structure
+* Breadth First Search (BFS)
+* Depth First Search (DFS)
+* Dijkstra’s Algorithm
+* A* Search
+* Greedy Best First Search
 
-```text
+⸻
+
+🏗️ Maze Generation Algorithms
+
+* Recursive Backtracker
+* Recursive Division
+* Prim’s Algorithm
+* Random Maze Generator
+
+⸻
+
+🛠️ Tech Stack
+
+* React
+* JavaScript (ES6+)
+* Tailwind CSS
+* Framer Motion
+* Vite
+* Lucide React
+
+⸻
+
+📁 Project Structure
+
 src/
-  components/
-    Cell.jsx
-    ControlBar.jsx
-    GridBoard.jsx
-    StatsPanel.jsx
-  hooks/
-    usePathfindingGrid.js
-  utils/
-    grid.js
-    maze.js
-    pathfinding.js
-    timing.js
-  App.jsx
-  constants.js
-  index.css
-  main.jsx
-```
+├── components/
+│   ├── Cell.jsx
+│   ├── ControlBar.jsx
+│   ├── GridBoard.jsx
+│   └── StatsPanel.jsx
+├── hooks/
+│   └── usePathfindingGrid.js
+├── utils/
+│   ├── grid.js
+│   ├── maze.js
+│   ├── pathfinding.js
+│   └── timing.js
+├── constants.js
+├── App.jsx
+├── index.css
+└── main.jsx
 
-## Getting Started
+⸻
 
-Install dependencies:
+🚀 Getting Started
 
-```bash
+Clone the repository
+
+git clone https://github.com/Soumya-xo/-pathfinding-visualizer.git
+cd -pathfinding-visualizer
+
+Install dependencies
+
 npm install
-```
 
-Run the development server:
+Start the development server
 
-```bash
 npm run dev
-```
 
-Open the app in your browser:
+Open:
 
-```text
-http://127.0.0.1:5173/
-```
+http://localhost:5173
 
-## Build
+⸻
 
-Create a production build:
+📦 Production Build
 
-```bash
+Build the project:
+
 npm run build
-```
 
 Preview the production build:
 
-```bash
 npm run preview
-```
 
-## Usage
+⸻
 
-1. Choose a maze algorithm.
-2. Click the maze button to generate a new maze.
+🎮 How to Use
+
+1. Select a maze generation algorithm.
+2. Generate a maze.
 3. Choose a pathfinding algorithm.
-4. Choose the animation speed.
-5. Click the green play button to visualize the search.
-6. Drag the start or destination node to reposition them.
-7. Click and drag across cells to draw or remove walls.
+4. Select animation speed.
+5. Click Visualize.
+6. Drag the Start or Target node.
+7. Draw walls by dragging the mouse.
+8. Observe the explored nodes and shortest path.
 
-## Notes
+⸻
 
-Open the app through the Vite development server, not by double-clicking `index.html`. The direct file URL will not run the React app correctly.
+💡 Future Improvements
+
+* Weighted nodes
+* Bidirectional Search
+* Jump Point Search
+* Hexagonal grid support
+* Diagonal movement
+* Mobile-friendly controls
+* Performance comparison dashboard
+
+⸻
+
+👨‍💻 Author
+
+Soumya Nayak
+
+If you enjoyed this project, consider giving it a ⭐ on GitHub.
