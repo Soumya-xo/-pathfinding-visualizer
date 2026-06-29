@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #f8fbff;
+  background: #0b0f17;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 50% -18%, rgba(45, 128, 185, 0.16), transparent 32rem),
+    #0b0f17;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+.pixel-title {
+  color: #2e83bf;
+  text-shadow:
+    0 0 8px rgba(62, 155, 220, 0.65),
+    2px 2px 0 #174462,
+    -1px -1px 0 #87caff;
+}
+
+.grid-board {
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  grid-template-rows: repeat(var(--rows), minmax(0, 1fr));
+}
+
+.node {
+  border-right: 1px solid rgba(79, 111, 135, 0.72);
+  border-bottom: 1px solid rgba(79, 111, 135, 0.72);
+  background: #f2f7ff;
+  transition:
+    background-color 120ms ease,
+    transform 120ms ease,
+    box-shadow 120ms ease;
+}
+
+.node-wall {
+  background: #07101a;
+  box-shadow: inset 0 0 0 1px rgba(4, 9, 16, 0.65);
+}
+
+.node-start {
+  background: #58d26e;
+  box-shadow: inset 0 0 0 1px rgba(2, 58, 20, 0.55), 0 0 9px rgba(88, 210, 110, 0.6);
+  cursor: grab;
+}
+
+.node-end {
+  background: #ef3e36;
+  box-shadow: inset 0 0 0 1px rgba(80, 6, 3, 0.55), 0 0 9px rgba(239, 62, 54, 0.6);
+  cursor: grab;
+}
+
+.node-visited {
+  animation: visited-pop 360ms ease-out both;
+  background: #246bfe;
+}
+
+.node-frontier {
+  animation: frontier-pulse 520ms ease-in-out infinite alternate;
+  background: #18d7ff;
+  box-shadow: 0 0 11px rgba(24, 215, 255, 0.75);
+}
+
+.node-path {
+  animation: path-rise 280ms ease-out both;
+  background: #ffd84d;
+  box-shadow: 0 0 10px rgba(255, 216, 77, 0.8);
+}
+
+@keyframes visited-pop {
+  0% {
+    transform: scale(0.35);
+    background: #18d7ff;
+    border-radius: 50%;
+  }
+  70% {
+    transform: scale(1.08);
+    border-radius: 2px;
+  }
+  100% {
+    transform: scale(1);
+    background: #246bfe;
+  }
+}
+
+@keyframes frontier-pulse {
+  from {
+    transform: scale(0.93);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes path-rise {
+  from {
+    transform: scale(0.38);
+  }
+  to {
+    transform: scale(1);
+  }
+}
